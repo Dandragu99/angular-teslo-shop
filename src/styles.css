@@ -1,0 +1,35 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import "tailwindcss";
+
+/* Animaciones personalizadas */
+@theme {
+  --animate-fadeIn: fadeIn 1s ease-in-out;
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+/* DaisyUI con temas */
+@plugin "daisyui" {
+  themes: night --default, dark --prefersdark;
+}
+
+/* Fuente personalizada */
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/assets/fonts/montserrat-alternatives/Montserrat-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+/* Registrar la fuente en Tailwind */
+@theme {
+  --font-montserrat: "Montserrat", sans-serif;
+}

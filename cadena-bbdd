@@ -1,0 +1,7 @@
+psql 'postgresql://neondb_owner:npg_hGJ4umwzvRH5@ep-muddy-poetry-a80tvqj7-pooler.eastus2.azure.neon.tech/neondb?sslmode=require&channel_binding=require'
+
+
+npg_hGJ4umwzvRH5
+
+
+JWT-SECRET -> 7mh}o4S5IWpY
